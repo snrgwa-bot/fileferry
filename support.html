@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support — FileFerry</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --text: #1d1d1f;
+            --muted: #6e6e73;
+            --accent: #0071e3;
+            --card-bg: #f5f5f7;
+            --border: #d2d2d7;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #000000;
+                --text: #f5f5f7;
+                --muted: #86868b;
+                --accent: #2997ff;
+                --card-bg: #1d1d1f;
+                --border: #424245;
+            }
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+        .container { max-width: 680px; margin: 0 auto; padding: 0 24px; }
+        nav {
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border);
+        }
+        nav .container { display: flex; align-items: center; justify-content: space-between; }
+        nav .logo { font-size: 20px; font-weight: 700; text-decoration: none; color: var(--text); }
+        nav .links a { color: var(--muted); text-decoration: none; margin-left: 24px; font-size: 14px; }
+        nav .links a:hover { color: var(--accent); }
+        .content { padding: 60px 0; }
+        h1 { font-size: 36px; font-weight: 700; margin-bottom: 12px; }
+        .intro { font-size: 17px; color: var(--muted); margin-bottom: 40px; }
+        h2 { font-size: 22px; font-weight: 700; margin: 32px 0 12px; }
+        h3 { font-size: 17px; font-weight: 600; margin: 20px 0 6px; }
+        p, li { font-size: 15px; color: var(--muted); margin-bottom: 8px; }
+        ul { padding-left: 20px; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .faq { background: var(--card-bg); border-radius: 12px; padding: 20px 24px; margin-bottom: 16px; }
+        .faq h3 { margin: 0 0 8px; color: var(--text); }
+        .faq p { margin: 0; }
+        .contact-box {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 32px;
+            text-align: center;
+            margin-top: 40px;
+        }
+        .contact-box h2 { margin: 0 0 8px; }
+        .contact-box p { margin: 0 0 16px; }
+        .contact-box a.btn {
+            display: inline-block;
+            background: var(--accent);
+            color: #fff;
+            padding: 12px 28px;
+            border-radius: 980px;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 32px 0;
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+        }
+        footer a { color: var(--muted); margin: 0 12px; text-decoration: none; }
+        footer a:hover { color: var(--accent); }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="container">
+        <a href="/" class="logo">FileFerry</a>
+        <div class="links">
+            <a href="/">Home</a>
+            <a href="support.html">Support</a>
+            <a href="privacy.html">Privacy</a>
+        </div>
+    </div>
+</nav>
+
+<div class="content">
+    <div class="container">
+        <h1>Support</h1>
+        <p class="intro">Having trouble with FileFerry? Check the common questions below or get in touch.</p>
+
+        <h2>Getting Started</h2>
+
+        <div class="faq">
+            <h3>Where is FileFerry?</h3>
+            <p>FileFerry lives in your menu bar at the top of the screen. Look for the drive icon near the clock, Wi-Fi, and battery icons. It does not appear in the Dock.</p>
+        </div>
+
+        <div class="faq">
+            <h3>How do I add a sync pair?</h3>
+            <p>Click the FileFerry icon in the menu bar, then click "Add Folder." Select a source folder on your Mac and a destination on your NAS or external drive. You can also drag and drop folders directly in Settings.</p>
+        </div>
+
+        <div class="faq">
+            <h3>What is a sync pair?</h3>
+            <p>A sync pair is a source folder on your Mac linked to a destination folder on your NAS or external drive. FileFerry syncs files from the source to the destination using rsync.</p>
+        </div>
+
+        <h2>NAS and Drives</h2>
+
+        <div class="faq">
+            <h3>My NAS is not detected</h3>
+            <p>FileFerry requires your NAS to be mounted as a volume in macOS. Open Finder, press Cmd+K, and connect to your NAS via SMB (e.g., smb://192.168.1.100/share). Once mounted, it will appear under /Volumes and FileFerry can sync to it.</p>
+        </div>
+
+        <div class="faq">
+            <h3>Which NAS devices are supported?</h3>
+            <p>FileFerry works with any SMB-mounted network drive, including Synology DiskStation, QNAP, Ubiquiti UNAS, TrueNAS, and any standard NAS. It also works with USB and Thunderbolt external drives.</p>
+        </div>
+
+        <div class="faq">
+            <h3>"NAS not mounted" error</h3>
+            <p>This means your NAS was not accessible when the sync started. Check your network connection, ensure the NAS is powered on, and verify the share is mounted in Finder. FileFerry checks the mount point before every sync attempt.</p>
+        </div>
+
+        <h2>Syncing</h2>
+
+        <div class="faq">
+            <h3>How does FileFerry sync files?</h3>
+            <p>FileFerry uses rsync, a battle-tested file transfer tool trusted by system administrators. It transfers only changed files (incremental sync), handles long filenames and special characters, and verifies file integrity automatically.</p>
+        </div>
+
+        <div class="faq">
+            <h3>Does it delete files on the destination?</h3>
+            <p>Yes. FileFerry uses rsync with the --delete flag, which means files that no longer exist in the source will be removed from the destination. This keeps your backup an exact mirror of the source folder.</p>
+        </div>
+
+        <div class="faq">
+            <h3>Can I sync in both directions?</h3>
+            <p>FileFerry syncs one way: from your Mac (source) to your NAS or drive (destination). Two-way sync is not currently supported.</p>
+        </div>
+
+        <h2>Pro Upgrade</h2>
+
+        <div class="faq">
+            <h3>What does Pro include?</h3>
+            <p>Pro unlocks unlimited sync pairs and all scheduling modes (interval, daily, weekly, monthly), including per-pair custom schedules. It is a one-time purchase with no subscription.</p>
+        </div>
+
+        <div class="faq">
+            <h3>How do I restore my purchase?</h3>
+            <p>Open FileFerry Settings, go to the Schedule tab, and click "Restore Purchases" at the bottom. You can also restore from the paywall screen. Your purchase is tied to your Apple ID and can be restored on any Mac signed into the same account.</p>
+        </div>
+
+        <div class="contact-box">
+            <h2>Still need help?</h2>
+            <p>Send us an email and we will get back to you as soon as possible.</p>
+            <a href="mailto:support@dumitrubumbu.com" class="btn">Email Support</a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <a href="/">Home</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <br><br>
+        &copy; 2026 Dumitru Bumbu. All rights reserved.
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — FileFerry</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --text: #1d1d1f;
+            --muted: #6e6e73;
+            --accent: #0071e3;
+            --card-bg: #f5f5f7;
+            --border: #d2d2d7;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #000000;
+                --text: #f5f5f7;
+                --muted: #86868b;
+                --accent: #2997ff;
+                --card-bg: #1d1d1f;
+                --border: #424245;
+            }
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+        .container { max-width: 680px; margin: 0 auto; padding: 0 24px; }
+        nav {
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border);
+        }
+        nav .container { display: flex; align-items: center; justify-content: space-between; }
+        nav .logo { font-size: 20px; font-weight: 700; text-decoration: none; color: var(--text); }
+        nav .links a { color: var(--muted); text-decoration: none; margin-left: 24px; font-size: 14px; }
+        nav .links a:hover { color: var(--accent); }
+        .content { padding: 60px 0; }
+        h1 { font-size: 36px; font-weight: 700; margin-bottom: 12px; }
+        .intro { font-size: 17px; color: var(--muted); margin-bottom: 40px; }
+        h2 { font-size: 22px; font-weight: 700; margin: 32px 0 12px; }
+        p, li { font-size: 15px; color: var(--muted); margin-bottom: 8px; }
+        ul { padding-left: 20px; margin-bottom: 16px; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .highlight {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin: 24px 0;
+        }
+        .highlight p { margin: 0; }
+        .summary-list { list-style: none; padding: 0; }
+        .summary-list li { padding: 4px 0; }
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 32px 0;
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+        }
+        footer a { color: var(--muted); margin: 0 12px; text-decoration: none; }
+        footer a:hover { color: var(--accent); }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="container">
+        <a href="/" class="logo">FileFerry</a>
+        <div class="links">
+            <a href="/">Home</a>
+            <a href="support.html">Support</a>
+            <a href="privacy.html">Privacy</a>
+        </div>
+    </div>
+</nav>
+
+<div class="content">
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p class="intro">Last updated: March 11, 2026</p>
+
+        <div class="highlight">
+            <p><strong>FileFerry does not collect, store, or transmit any personal data.</strong> Your files and settings stay entirely on your Mac.</p>
+        </div>
+
+        <h2>1. Information We Collect</h2>
+        <p>FileFerry does not collect any personal information. Specifically, we do not collect:</p>
+        <ul>
+            <li>Personal information (name, email, etc.)</li>
+            <li>File contents or metadata</li>
+            <li>Sync activity or usage data</li>
+            <li>Network or location information</li>
+            <li>Device identifiers or analytics</li>
+            <li>Crash reports or diagnostics</li>
+        </ul>
+        <p>The app operates entirely offline and locally on your Mac.</p>
+
+        <h2>2. Data Storage</h2>
+        <p>All data created by FileFerry is stored locally on your device:</p>
+        <ul>
+            <li>Sync pair configurations (folder paths, names)</li>
+            <li>User preferences (schedule, launch at login)</li>
+            <li>Sync logs (stored temporarily in memory)</li>
+        </ul>
+        <p>Data is stored in macOS UserDefaults. No external servers, cloud storage, or third-party services are used. All data is removed when you uninstall the app.</p>
+
+        <h2>3. File Access</h2>
+        <p>FileFerry only accesses folders you explicitly configure for syncing. Access is granted through macOS file picker dialogs. The app uses the built-in macOS rsync utility to transfer files from your source folder to your destination folder. It does not access any files outside of your configured sync pairs.</p>
+
+        <h2>4. Third-Party Services</h2>
+        <p>FileFerry does not use any third-party services, including analytics platforms, crash reporting tools, advertising networks, social media integrations, or external APIs. The app is completely self-contained.</p>
+
+        <h2>5. Network Activity</h2>
+        <p>FileFerry only initiates network connections to your configured NAS or network storage when you trigger a sync. It uses standard file-sharing protocols (SMB). The app does not connect to any external servers, send telemetry, or communicate with third parties.</p>
+
+        <h2>6. In-App Purchases</h2>
+        <p>FileFerry offers a one-time Pro upgrade through the Mac App Store. Purchase transactions are handled entirely by Apple. We do not receive or store any payment information.</p>
+
+        <h2>7. macOS Permissions</h2>
+        <p>FileFerry may request the following permissions:</p>
+        <ul>
+            <li><strong>Full Disk Access (optional):</strong> Required only to sync protected system folders.</li>
+            <li><strong>Notifications:</strong> To inform you when syncs complete or fail.</li>
+        </ul>
+        <p>You can review and modify these at any time in System Settings &gt; Privacy &amp; Security.</p>
+
+        <h2>8. Children's Privacy</h2>
+        <p>FileFerry does not collect any information from anyone, including children under 13.</p>
+
+        <h2>9. Data Deletion</h2>
+        <p>To remove all app data, uninstall FileFerry or delete <code>~/Library/Preferences/com.dumitrubumbu.FileFerry.plist</code>. Since no data is stored externally, uninstalling removes all traces.</p>
+
+        <h2>10. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Changes will be reflected in the "Last Updated" date above.</p>
+
+        <h2>11. Contact</h2>
+        <p>If you have questions about this Privacy Policy, email us at <a href="mailto:support@dumitrubumbu.com">support@dumitrubumbu.com</a>.</p>
+
+        <div class="highlight">
+            <p><strong>Summary:</strong></p>
+            <ul class="summary-list">
+                <li>Zero data collection</li>
+                <li>No external servers</li>
+                <li>No tracking or analytics</li>
+                <li>Local storage only</li>
+                <li>You control all file access</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <a href="/">Home</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <br><br>
+        &copy; 2026 Dumitru Bumbu. All rights reserved.
+    </div>
+</footer>
+
+</body>
+</html>
